@@ -20,7 +20,7 @@ strings ("words")
 
 nil  (daorun)
 
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+
 
 ## Operators:
 =
@@ -55,7 +55,7 @@ se
 
 ia
 
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+
 ## precedence and grouping:
 broz verdon = (verd1 + verd2)/2; 
 
@@ -133,7 +133,7 @@ for (var a = 1; a < 10; a = a + 1) {
 
 }
 
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+
 ## Functions:
 gaomon irughasUnyarys(a,b){
 
@@ -150,7 +150,7 @@ fun returnSum(a, b) {
 }
 
 
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+
 ## Classes:
 Lus Kisalbar{
 
